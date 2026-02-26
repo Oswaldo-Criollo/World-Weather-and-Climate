@@ -55,8 +55,6 @@ const weatherInfo = {
   winddirection: current.winddirection
 };
 
-// Save in localStorage
-//localStorage.setItem("weatherData", JSON.stringify(weatherInfo));
 
 
 }
@@ -69,20 +67,3 @@ const weatherInfo = {
 
 });
 
-
-/*
-window.addEventListener("DOMContentLoaded", function() {
-  const savedData = localStorage.getItem("weatherData");
-
-  if (savedData) {
-    const data = JSON.parse(savedData);
-
-    weatherResult.innerHTML = `
-      <p>Clima actual en ${data.name}:</p>
-      <p>Temperatura: ${data.temperature}°C</p>
-      <p>Viento: ${data.windspeed} km/h</p>
-      <p>Dirección del viento: ${data.winddirection}°</p>
-    `;
-  }
-});
-*/
