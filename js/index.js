@@ -30,8 +30,8 @@ try{
 
      console.log("Coords:", latitude, longitude);
 
-     /////// Get Weather and Climate ////////////////
      
+     /////// Get Weather and Climate ////////////////
     const weatherUrl = `https://api.open-meteo.com/v1/forecast?latitude=${latitude}&longitude=${longitude}&current_weather=true`;
     const weatherResponse = await fetch(weatherUrl);
     const weatherData = await weatherResponse.json();
@@ -39,23 +39,17 @@ try{
     console.log("son los datos del clima",weatherData);
     
     const current = weatherData.current_weather;
-    
-    weatherResult.innerHTML = `
+
+    var display = document.getElementById("weatherResult");
+
+    var dataDisplay = document.createElement("weatherResult");
+    display.innerHTML = `
       <p>Current climate in ${name}:</p>
       <p>Temperature: ${current.temperature}°C</p>
       <p>Wind speed: ${current.windspeed} km/h</p>
       <p>Wind direction: ${current.winddirection}°</p>
     `;
-
-
-const weatherInfo = {
-  name,
-  temperature: current.temperature,
-  windspeed: current.windspeed,
-  winddirection: current.winddirection
-};
-
-
+     display.appendChild(dataDisplay);
 
 }
 
@@ -66,4 +60,3 @@ const weatherInfo = {
   event.target.reset();
 
 });
-
