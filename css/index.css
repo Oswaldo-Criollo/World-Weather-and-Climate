@@ -39,7 +39,6 @@ h1 {
  
 
 
-
 p{
     margin: 0 auto;
     text-align: end;
@@ -49,7 +48,18 @@ p{
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     gap: 1rem; 
 }
+/*
 
+div{
+    margin: 0 auto;
+    text-align: end;
+    color: white;
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem; 
+}
+    */
 
 
 
@@ -82,7 +92,8 @@ p{
     }
 
 
-    button {
+
+ button {
     width: 40%;
     font-size: 1rem;
     border-radius: 20px;
@@ -152,8 +163,8 @@ p{
 
 
     button {
-    width: 40%;
-    font-size: 2rem;
+    width: 35%;
+    font-size: 1rem;
     border-radius: 20px;
     padding: 5px;
     margin: 2rem;
@@ -174,7 +185,7 @@ p{
 
     label {
     width: 30%;
-    font-size: 1.5rem;
+    font-size: 1rem;
     color: black;
     font-weight: bold;
     display: block;
@@ -194,12 +205,16 @@ p{
     
 
         div {
-    width: 50%;
+    width: 40%;
     font-size: 1rem;
     background: #16a085;
     border-radius: 20px;
     padding: 1.5rem;
     margin: auto;
+    position:absolute;
+    top: 20rem;
+    left: 18rem;
+
 
     }
 
@@ -221,7 +236,7 @@ p{
 
 
     button {
-    width: 40%;
+    width: 35%;
     font-size: 2rem;
     border-radius: 20px;
     padding: 5px;
@@ -269,6 +284,9 @@ p{
     border-radius: 20px;
     padding: 1.5rem;
     margin: auto;
+    position:absolute;
+    top: 20rem;
+    left: 25rem;
 
     }
 
@@ -318,7 +336,7 @@ p{
     font-weight: bold;
     display: block;
     margin-left: 2rem;
-     margin-top: 5rem;
+    margin-top: 5rem;
     
     }
 
@@ -339,6 +357,9 @@ p{
     border-radius: 20px;
     padding: 1.5rem;
     margin: auto;
+    position:absolute;
+    top: 25rem;
+    left: 30rem;
 
     }
 

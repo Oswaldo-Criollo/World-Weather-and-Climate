@@ -13,13 +13,21 @@
 </head>
 <body class = "content">
         <h1>Welcome to World Weather and Climate</h1>
+        
 
         <section>
+            <form id ="countryNumber">
+                <label id="numberC">Choose how many country want to check</label> 
+                <input id="enterNumber" type="number" name ="howMany" required> <br>
+                <button id ="submitNumber"type="submit">Submit </button> 
+            </form>
+
+            
             <form id ="ubications">
-                <label>Choose you Country</label> 
-                <input type="text" name="usersCountry" required> <br>
-                
-                <button type="submit">Search Weather</button> 
+                <label id="choose">Choose country</label> 
+                <input id = "enterCountry" type="text" name="usersCountry" required> <br>
+                <button id="submit">Search Weather</button> 
+                <button type = "submit" id="resetBotton">Reset</button> 
             </form>
          </section> 
 
